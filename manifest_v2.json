@@ -40,14 +40,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.4.3",
-      "file_name": "downloads/com.xiaochong.campus.release.1.4.3.rpk",
-      "versionCode": 143
+      "version": "1.4.4",
+      "file_name": "downloads/com.xiaochong.campus.release.1.4.4.rpk",
+      "versionCode": 144
     },
     "xmb10p": {
-      "version": "1.4.3",
-      "file_name": "downloads/com.xiaochong.campus.release.1.4.3.rpk",
-      "versionCode": 143
+      "version": "1.4.4",
+      "file_name": "downloads/com.xiaochong.campus.release.1.4.4.rpk",
+      "versionCode": 144
     }
   },
   "ext": {}
